@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ClipboardPlus.App/ClipboardPlus.App.csproj" />
+    <Project Path="src/ClipboardPlus.Core/ClipboardPlus.Core.csproj" />
+    <Project Path="src/ClipboardPlus.Platform/ClipboardPlus.Platform.csproj" />
+    <Project Path="src/ClipboardPlus.Storage/ClipboardPlus.Storage.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ClipboardPlus.Core.Tests/ClipboardPlus.Core.Tests.csproj" />
+    <Project Path="tests/ClipboardPlus.Storage.Tests/ClipboardPlus.Storage.Tests.csproj" />
+  </Folder>
+</Solution>

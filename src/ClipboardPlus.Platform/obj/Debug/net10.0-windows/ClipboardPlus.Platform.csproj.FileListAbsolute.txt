@@ -1,0 +1,16 @@
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\ClipboardPlus.Platform.csproj.AssemblyReference.cache
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\ClipboardPlus.Platform.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\ClipboardPlus.Platform.AssemblyInfoInputs.cache
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\ClipboardPlus.Platform.AssemblyInfo.cs
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\ClipboardPlus.Platform.csproj.CoreCompileInputs.cache
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\ClipboardPlus.Platform.sourcelink.json
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\bin\Debug\net10.0-windows\ClipboardPlus.Platform.deps.json
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\bin\Debug\net10.0-windows\ClipboardPlus.Platform.dll
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\bin\Debug\net10.0-windows\ClipboardPlus.Platform.pdb
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\bin\Debug\net10.0-windows\ClipboardPlus.Core.dll
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\bin\Debug\net10.0-windows\ClipboardPlus.Core.pdb
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\Clipboar.A0912A1B.Up2Date
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\ClipboardPlus.Platform.dll
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\refint\ClipboardPlus.Platform.dll
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\ClipboardPlus.Platform.pdb
+C:\Users\PC_User\Documents\Codex\2026-12-14\design-md-clipboardplus-1-2-design\github-clipboardplus\src\ClipboardPlus.Platform\obj\Debug\net10.0-windows\ref\ClipboardPlus.Platform.dll
