@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ClipboardPlus.Platform/1.0.0": {
+        "dependencies": {
+          "ClipboardPlus.Core": "1.0.0"
+        },
+        "runtime": {
+          "ClipboardPlus.Platform.dll": {}
+        }
+      },
+      "ClipboardPlus.Core/1.0.0": {
+        "runtime": {
+          "ClipboardPlus.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ClipboardPlus.Platform/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ClipboardPlus.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
